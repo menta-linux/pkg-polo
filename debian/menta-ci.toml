@@ -1,2 +1,2 @@
 schema_version = 1
-release_policy = "releases"
+release_policy = "snapshot"
